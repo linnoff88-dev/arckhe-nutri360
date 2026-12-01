@@ -241,7 +241,7 @@ PAGAMENTOS:
 ### Estrutura do Monorepo
 
 ```
-nutri360/
+arckhe-nutri360/
 |-- apps/
 |   |-- api/                 # Backend Fastify/NestJS
 |   |-- web/                 # Frontend Next.js (nutri)
